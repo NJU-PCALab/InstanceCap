@@ -54,9 +54,9 @@ python instancecap.py
 
 ### 3. Caption Quantitative Evaluation
 
-**3DVAE score**  and **CLIP SenbySen** [usage guide](.\eval).
+Use **3DVAE score** and **VQA score (VQAScore)** for the camera-ready evaluation; see the [evaluation guide](./eval/README.md) for dependencies, inputs, and commands. `senbysen.py` is retained for historical CLIP SenbySen experiments and was replaced by VQA score in the camera-ready version, as explained in [Issue #4](https://github.com/NJU-PCALab/InstanceCap/issues/4#issuecomment-3038562373).
 
-<img src="..\assets\visual.png"  width="50%" align="center"/>
+<img src="../assets/visual.png"  width="50%" align="center"/>
 
 ## InstanceCap-Captioner
 We present **InstanceCap-Captioner**, a video captioning model fine-tuned from *Qwen2.5VL-7B* on the InstanceVid dataset. It enables end-to-end generation of high-quality video descriptions and annotations.
